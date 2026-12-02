@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://isnardokun.github.io/datamine-audit-preview/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DataMine</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T21:59:05+00:00</news:publication_date>
+      <news:title>Docker Sandboxes bug could leak AI API keys via malicious updates</news:title>
+    </news:news>
+    <image:image><image:loc>https://isnardokun.github.io/datamine-audit-preview/wp-content/uploads/2026/12/datamine-real-1.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://isnardokun.github.io/datamine-audit-preview/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DataMine</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T20:35:25+00:00</news:publication_date>
+      <news:title>Fake 2FA and AI apps on Microsoft Store hide backdoors</news:title>
+    </news:news>
+    <image:image><image:loc>https://isnardokun.github.io/datamine-audit-preview/wp-content/uploads/2026/12/datamine-real-2.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://isnardokun.github.io/datamine-audit-preview/degraded-performance-with-dots-and-chat/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DataMine</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T19:03:57+00:00</news:publication_date>
+      <news:title>Degraded performance with Dots and Chat</news:title>
+    </news:news>
+    <image:image><image:loc>https://isnardokun.github.io/datamine-audit-preview/wp-content/uploads/2026/12/datamine-real-10.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://isnardokun.github.io/datamine-audit-preview/nextgen-healthcare-mirth-connect/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>DataMine</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01T12:00:00+00:00</news:publication_date>
+      <news:title>Nextgen Healthcare Mirth Connect</news:title>
+    </news:news>
+    <image:image><image:loc>https://isnardokun.github.io/datamine-audit-preview/wp-content/uploads/2026/12/datamine-real-0.png</image:loc></image:image>
+  </url>
+</urlset>
